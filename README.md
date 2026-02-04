@@ -1,16 +1,31 @@
-# flutter_app_1
+# Community App
 
-A new Flutter project.
+An admin-only community management app built with **Flutter** and **Firebase**.
 
-## Getting Started
+## Features
+- View community members across different cities
+- Admin-only access to:
+  - Add members
+  - Delete members
+  - Manage committee and president lists
+  - Create and manage samity/groups
+- Designed for community support, donations, and helping people in need
 
-This project is a starting point for a Flutter application.
+## Authentication
+- Uses **Firebase Authentication**
+- No public sign-up or password recovery
+- Only authorized admin accounts can access write operations
 
-A few resources to get you started if this is your first Flutter project:
+## Backend
+- Firebase Firestore for data storage
+- Firebase rules enforce admin-only read/write access
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Setup
+1. Clone the repository
+2. Create your own Firebase project
+3. Configure Firebase for Flutter (Android / iOS / Web)
+4. Add your Firebase configuration files
+5. Run the app:
+   ```bash
+   flutter pub get
+   flutter run
